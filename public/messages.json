@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "room": "general",
+    "author": "Ava Jones",
+    "time": "9:10 AM",
+    "text": "Good morning everyone. Let's have a great week, and reminder that we have lunch catering this friday!"
+  },
+  {
+    "id": 2,
+    "room": "general",
+    "author": "Bella Parks",
+    "time": "9:24 AM",
+    "text": "Reminder: We have a team meeting tomorrow @here."
+  },
+  {
+    "id": 3,
+    "room": "general",
+    "author": "Bryan Allen",
+    "time": "10:02 AM",
+    "text": "I can share the latest website design updates."
+  },
+  {
+    "id": 4,
+    "room": "general",
+    "author": "Faith Douglas",
+    "time": "10:15 AM",
+    "text": "Thanks, Bryan! See everyone tomorrow."
+  },
+  {
+    "id": 5,
+    "room": "announcements",
+    "author": "Faith Douglas",
+    "time": "8:45 AM",
+    "text": "The updated project schedule is ready to review."
+  },
+  {
+    "id": 6,
+    "room": "announcements",
+    "author": "Nathan Brown",
+    "time": "9:05 AM",
+    "text": "Our next check-in is scheduled for Friday."
+  },
+  {
+    "id": 7,
+    "room": "design-team",
+    "author": "Kim Dean",
+    "time": "11:15 AM",
+    "text": "I finished the first homepage mockup!"
+  },
+  {
+    "id": 8,
+    "room": "design-team",
+    "author": "Bella Parks",
+    "time": "11:30 AM",
+    "text": "The new colors look great!"
+  },
+  {
+    "id": 9,
+    "room": "dm:Ava Jones",
+    "author": "Ava Jones",
+    "time": "9:30 AM",
+    "text": "Hey! How is the KWebify project going?"
+  },
+  {
+    "id": 10,
+    "room": "dm:Bella Parks",
+    "author": "Bella Parks",
+    "time": "Yesterday",
+    "text": "Can you send me the notes from our last meeting?"
+  },
+  {
+    "id": 11,
+    "room": "dm:Bryan Allen",
+    "author": "Bryan Allen",
+    "time": "10:15 AM",
+    "text": "The new layout looks great!"
+  },
+  {
+    "id": 12,
+    "room": "dm:Faith Douglas",
+    "author": "Faith Douglas",
+    "time": "Monday",
+    "text": "Let me know when you are free to review the project."
+  },
+  {
+    "id": 13,
+    "room": "dm:Kim Dean",
+    "author": "Kim Dean",
+    "time": "Tuesday",
+    "text": "Thanks for helping with the design!"
+  },
+  {
+    "id": 14,
+    "room": "dm:Nathan Brown",
+    "author": "Nathan Brown",
+    "time": "Yesterday",
+    "text": "Are we still meeting this afternoon?"
+  }
+]
